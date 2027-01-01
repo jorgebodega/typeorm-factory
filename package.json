@@ -9,7 +9,7 @@
 		"@faker-js/faker": "10.6.0",
 		"@swc/core": "1.16.13",
 		"@swc/jest": "0.2.39",
-		"@tsconfig/node24": "24.0.5",
+		"@tsconfig/node26": "26.0.0",
 		"@tsconfig/strictest": "2.0.8",
 		"@types/jest": "30.0.0",
 		"@types/node": "25.9.8",
